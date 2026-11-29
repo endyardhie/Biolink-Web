@@ -10,6 +10,7 @@ Anda boleh menggunakan dan memodifikasi template untuk kebutuhan pribadi, usaha,
 | --- | --- | --- | --- |
 | Kopi Senja | Kedai kopi, hijau dan krem, logo SVG | [kopi-senja/](kopi-senja/) | [Buka demo](https://endyardhie.github.io/Biolink-Web/kopi-senja/) |
 | Sobat Jastip | Jasa titip dan ekspedisi, hijau dan terracotta, seluruh data contoh | [sobat-jastip/](sobat-jastip/) | [Buka demo](https://endyardhie.github.io/Biolink-Web/sobat-jastip/) |
+| Warung Padang Uni Reni | Rumah makan Padang, merah cabai dan hijau daun, menu serta kontak demo | [warung-padang-uni-reni/](warung-padang-uni-reni/) | [Buka demo](https://endyardhie.github.io/Biolink-Web/warung-padang-uni-reni/) |
 
 ## Menambahkan template
 
@@ -19,4 +20,4 @@ Lihat [panduan kontribusi](CONTRIBUTING.md) untuk persyaratan lengkap.
 
 ## Lisensi
 
-[MIT License](LICENSE) — gratis digunakan, dimodifikasi, dan didistribusikan, termasuk untuk penggunaan komersial, dengan menyertakan pemberitahuan hak cipta dan lisensi. Layanan hosting atau domain yang Anda pilih dapat memiliki biaya dan ketentuannya sendiri.
+[MIT License](LICENSE) — gratis digunakan, dimodifikasi, dan didistribusikan, termasuk untuk penggunaan komersial, dengan menyertakan pemberitahuan hak cipta dan lisensi. Periksa lisensi masing-masing aset pihak ketiga jika ada.
