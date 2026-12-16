@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144">
+  <title>NP</title>
+  <rect width="144" height="144" fill="#503ce8"/>
+  <g transform="rotate(-8 72 72)">
+    <path fill="#ffdbed" d="M22 104V40h16l20 32V40h17v64H59L39 72v32z"/>
+    <path fill="#fff" fill-rule="evenodd" d="M81 104V40h23c31 0 31 44 0 44h-6v20zm17-35h6c10 0 10-14 0-14h-6z"/>
+    <path fill="none" stroke="#ffdc46" stroke-width="5" stroke-linecap="round" d="M34 117q32-6 64-3"/>
+  </g>
+</svg>

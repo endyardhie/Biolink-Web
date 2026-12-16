@@ -8,7 +8,7 @@ Terima kasih telah membantu memperluas koleksi template biolink yang gratis digu
 2. Buat satu folder baru menggunakan huruf kecil dan tanda hubung, misalnya `toko-bunga/`. Jangan menimpa template lain.
 3. Sertakan `index.html`, aset lokal yang diperlukan, `README.md`, `preview.jpg` atau `preview.png`, dan salinan lisensi MIT repo.
 4. Tulis petunjuk penggunaan, bagian yang perlu diganti, kebutuhan dependensi jika ada, serta informasi demo.
-5. Tambahkan template ke tabel koleksi pada README utama.
+5. Tambahkan template ke tabel koleksi pada README utama dan ke galeri di `index.html` utama. Sesuaikan jumlah template. Untuk galeri, gunakan screenshot versi ponsel dengan lebar viewport 390 piksel.
 6. Ajukan pull request berisi deskripsi template dan hasil pemeriksaan.
 
 ## Pedoman

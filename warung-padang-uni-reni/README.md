@@ -4,6 +4,8 @@ Template biolink untuk rumah makan Padang dengan nuansa merah cabai, hijau daun,
 
 [🌐 Lihat demo GitHub Pages](https://endyardhie.github.io/Biolink-Web/warung-padang-uni-reni/) · [Kembali ke koleksi](../README.md)
 
+![Tampilan Warung Padang Uni Reni di ponsel](preview.jpg)
+
 ## Cara menggunakan
 
 Buka `index.html` langsung di browser; tidak perlu instalasi, framework, maupun proses build. Untuk hosting statis, unggah seluruh isi folder ini dengan `index.html` tetap di root.
@@ -17,7 +19,7 @@ Semua nama, alamat, nomor WhatsApp, media sosial, jam buka, dan harga dalam temp
 - Tautan `example.com/uni-reni/...` adalah placeholder media sosial, bukan akun aktif. Ganti tujuan dan teks tautannya.
 - Ubah tautan pencarian Google Maps ke lokasi warung yang sebenarnya.
 - `styles.css`: sesuaikan palet warna melalui variabel di bagian `:root`.
-- `preview.svg`: pratinjau ilustrasi untuk dokumentasi; tidak dibutuhkan oleh halaman saat berjalan.
+- `preview.jpg` dan `preview.svg`: screenshot dan ilustrasi untuk dokumentasi; tidak dibutuhkan oleh halaman saat berjalan.
 
 Halaman menggunakan Google Fonts secara opsional. Jika font eksternal tidak tersedia, browser memakai font fallback. Semua ilustrasi makanan dibuat dengan CSS tanpa gambar eksternal.
 
