@@ -23,3 +23,19 @@ Terima kasih telah membantu memperluas koleksi template biolink yang gratis digu
 - Kontribusi kode menggunakan lisensi MIT repo; jelaskan lisensi aset pihak ketiga jika ada.
 
 Untuk memperbaiki template yang sudah ada, jelaskan masalah dan hasil setelah perbaikannya. Sertakan gambar jika tampilan berubah.
+
+## Unduhan per template
+
+Di setiap kartu, arahkan tautan demo ke `nama-folder/index.html` dengan `target="_blank"`. Tambahkan tautan `href="downloads/nama-folder.zip"` dan `download="nama-folder.zip"` di samping kode sumber. Sertakan juga tautan ke ZIP pada tabel README.
+
+Setelah memperbarui template dan screenshot, masukkan file template ke Git dengan `git add nama-folder/`. Jalankan perintah berikut di direktori utama menggunakan Python 3.9 atau lebih baru dan Git.
+
+```sh
+python3 scripts/build_zips.py
+python3 scripts/build_zips.py --check
+git add downloads/
+```
+
+Skrip membaca isi file kerja yang terdaftar di Git. Hanya file dari satu folder template yang masuk ke setiap arsip. Tautan kembali ke koleksi di README arsip mengarah ke galeri online. Jika template dihapus, hapus ZIP terkait juga. Sertakan arsip yang berubah dalam commit yang sama dengan sumbernya.
+
+Uji tombol **Download ZIP** di galeri, ekstrak ke folder kosong, lalu buka `index.html`. Pembuatan ZIP hanya diperlukan untuk memelihara galeri. Pengguna template tidak perlu memasang Python atau Git.

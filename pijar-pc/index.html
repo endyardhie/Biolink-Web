@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pijar PC — Toko komputer</title>
+    <meta
+      name="description"
+      content="Perakit PC dengan simulasi harga RAM dan SSD, pilihan paket, serta layanan servis."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <button class="share" aria-label="Bagikan halaman">
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="18" cy="5" r="3" />
+          <circle cx="6" cy="12" r="3" />
+          <circle cx="18" cy="19" r="3" />
+          <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+          <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+        </svg>
+      </button>
+      <header>
+        <h1>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 20v2" />
+            <path d="M12 2v2" />
+            <path d="M17 20v2" />
+            <path d="M17 2v2" />
+            <path d="M2 12h2" />
+            <path d="M2 17h2" />
+            <path d="M2 7h2" />
+            <path d="M20 12h2" />
+            <path d="M20 17h2" />
+            <path d="M20 7h2" />
+            <path d="M7 20v2" />
+            <path d="M7 2v2" />
+            <rect x="4" y="4" width="16" height="16" rx="2" />
+            <rect x="8" y="8" width="8" height="8" rx="1" /></svg
+          >Pijar PC
+        </h1>
+        <p>Komputer rakitan & servis di Bandung</p>
+      </header>
+      <figure>
+        <img src="hero.webp" alt="PC rakitan hitam dengan kipas berlampu biru" />
+        <figcaption>
+          <div><small>Paket favorit</small>Studio 16</div>
+          <b>Rp8.450.000</b>
+        </figcaption>
+      </figure>
+      <section>
+        <button class="link main" data-open="order">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+            />
+            <circle cx="12" cy="12" r="3" /></svg
+          ><span>Rakit PC sendiri</span
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m9 18 6-6-6-6" />
+          </svg></button
+        ><button class="link" data-open="spec">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect width="20" height="14" x="2" y="3" rx="2" />
+            <line x1="8" x2="16" y1="21" y2="21" />
+            <line x1="12" x2="12" y1="17" y2="21" /></svg
+          ><span>Spesifikasi paket</span
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m9 18 6-6-6-6" />
+          </svg></button
+        ><a class="link" href="mailto:pijar@example.com"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+            <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+          ><span>Konsultasi servis</span
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" /></svg></a
+        ><a
+          class="link"
+          href="https://www.google.com/maps/search/?api=1&amp;query=Cicendo%2C%20Bandung"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+            />
+            <circle cx="12" cy="10" r="3" /></svg
+          ><span>Kunjungi toko<small>Cicendo, Bandung</small></span
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" /></svg
+        ></a>
+      </section>
+      <footer>Pijar PC · Halaman demo</footer>
+    </main>
+    <dialog id="spec" aria-labelledby="spec-title">
+      <form method="dialog">
+        <button aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </form>
+      <h2 id="spec-title">Paket komputer</h2>
+      <details>
+        <summary>
+          Harian 8<svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14" />
+            <path d="M12 5v14" />
+          </svg>
+        </summary>
+        <p>Prosesor 4 inti, RAM 8 GB, SSD 256 GB dan grafis terintegrasi untuk kerja harian.</p>
+      </details>
+      <details>
+        <summary>
+          Studio 16<svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14" />
+            <path d="M12 5v14" />
+          </svg>
+        </summary>
+        <p>Prosesor 6 inti, RAM 16 GB, SSD 512 GB dan kartu grafis 6 GB untuk desain.</p>
+      </details>
+      <details>
+        <summary>
+          Render 32<svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14" />
+            <path d="M12 5v14" />
+          </svg>
+        </summary>
+        <p>Prosesor 8 inti, RAM 32 GB, SSD 1 TB dan kartu grafis 12 GB untuk produksi video.</p>
+      </details>
+      <p>Harga unit saja, tanpa monitor dan aksesori.</p>
+    </dialog>
+    <dialog id="order" aria-labelledby="order-title">
+      <form method="dialog">
+        <button aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </form>
+      <h2 id="order-title">Rakit PC sendiri</h2>
+      <form id="cart">
+        <label
+          >Paket dasar<select id="product">
+            <option value="3950000">Harian 8 · Rp3.950.000</option>
+            <option value="8450000">Studio 16 · Rp8.450.000</option>
+            <option value="14900000">Render 32 · Rp14.900.000</option>
+          </select></label
+        ><label
+          >Tambahan RAM<select id="ram">
+            <option value="0">Standar</option>
+            <option value="350000">8 GB (+Rp350.000)</option>
+            <option value="650000">16 GB (+Rp650.000)</option>
+          </select></label
+        ><label
+          >SSD kedua<select id="ssd">
+            <option value="0">Tanpa tambahan</option>
+            <option value="550000">512 GB (+Rp550.000)</option>
+            <option value="990000">1 TB (+Rp990.000)</option>
+          </select></label
+        >
+        <div class="row">
+          <b>Unit</b>
+          <div class="stepper">
+            <button type="button" id="less" aria-label="Kurangi">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+              </svg></button
+            ><span id="qty">1</span
+            ><button type="button" id="more" aria-label="Tambah">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5v14" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="row"><b>Total</b><output id="total"></output></div>
+        <button class="send">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+          </svg>
+          Salin rincian</button
+        ><small>Simulasi saja. Salin rincian untuk dibagikan ke admin.</small>
+      </form>
+    </dialog>
+    <div role="status"></div>
+  </body>
+</html>

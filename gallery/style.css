@@ -246,13 +246,18 @@ input::placeholder {
 .card {
   flex: 1;
 }
-.source {
+.card-actions {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  border-top: 1px solid var(--line);
+  container-type: inline-size;
+}
+.card-actions a {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 7px;
-  min-height: 40px;
-  border-top: 1px solid var(--line);
+  min-height: 44px;
   color: var(--muted);
   font-size: 13px;
   font-weight: 650;
@@ -264,8 +269,33 @@ input::placeholder {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.source svg {
+.card-actions svg {
   width: 16px;
+}
+.card-actions .download {
+  color: var(--accent);
+  background: var(--soft);
+  font-weight: 750;
+}
+.card-actions .download:hover,
+.card-actions .download:focus-visible {
+  background: var(--brand);
+  color: white;
+  outline-color: white;
+}
+@container (max-width: 250px) {
+  .card-actions a {
+    gap: 4px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 520px) {
+  .card-actions {
+    grid-template-columns: 1fr;
+  }
+  .card-actions a {
+    font-size: 13px;
+  }
 }
 .template a:focus-visible {
   outline-offset: -3px;
@@ -275,6 +305,17 @@ input::placeholder {
   overflow: hidden;
   border-bottom: 1px solid var(--line);
   position: relative;
+}
+.card[href^="saku-mart"] .preview img {
+  width: 105%;
+  margin-left: -2.5%;
+}
+.card[href^="kilap-lab"] .preview img {
+  width: 107%;
+  margin-left: -3.5%;
+}
+.card[href^="langkah"] .preview img {
+  margin-top: -3%;
 }
 .card[href^="kantin-saji"] .preview img {
   width: 109%;

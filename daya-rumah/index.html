@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daya Rumah — Toko elektronik</title>
+    <meta
+      name="description"
+      content="Katalog elektronik rumah tangga dengan simulasi konsumsi listrik berdasarkan durasi pemakaian."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <button class="share" aria-label="Bagikan halaman">
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="18" cy="5" r="3" />
+          <circle cx="6" cy="12" r="3" />
+          <circle cx="18" cy="19" r="3" />
+          <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+          <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+        </svg>
+      </button>
+      <header>
+        <h1>Daya Rumah</h1>
+        <p>Elektronik dapur di Malang</p>
+      </header>
+      <img src="hero.webp" alt="Ketel listrik, air fryer dan blender di atas meja dapur" />
+      <section>
+        <button class="link main" data-open="products">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 22v-5" />
+            <path d="M15 8V2" />
+            <path d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z" />
+            <path d="M9 8V2" /></svg
+          ><span>Lihat produk</span
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m9 18 6-6-6-6" />
+          </svg></button
+        ><button class="link" data-open="custom"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z"
+            /></svg
+          ><span>Hitung pemakaian listrik<small>Estimasi kWh per bulan</small></span
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m9 18 6-6-6-6" /></svg></button
+        ><a
+          class="link"
+          href="https://www.google.com/maps/search/?api=1&amp;query=Klojen%2C%20Malang"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+            />
+            <circle cx="12" cy="10" r="3" /></svg
+          ><span>Kunjungi toko<small>Klojen, Malang</small></span
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" /></svg></a
+        ><a class="link" href="mailto:dayarumah@example.com"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+            <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+          ><span>Tanya stok & garansi</span
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" /></svg
+        ></a>
+        <details>
+          <summary>
+            Apakah tersedia pengantaran?<svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14" />
+              <path d="M12 5v14" />
+            </svg>
+          </summary>
+          <p>
+            Pengantaran dalam kota tersedia Senin sampai Sabtu. Sampaikan alamat ke admin untuk estimasi
+            ongkos kirim.
+          </p>
+        </details>
+      </section>
+      <footer>Daya Rumah · Halaman demo</footer>
+    </main>
+    <dialog id="products" aria-labelledby="products-title">
+      <form method="dialog">
+        <button aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </form>
+      <h2 id="products-title">Koleksi dapur</h2>
+      <details>
+        <summary>
+          Ketel · Rp295.000<svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14" />
+            <path d="M12 5v14" />
+          </svg>
+        </summary>
+        <p>Daya 600 W, kapasitas 1,2 L, dan alas putar.</p>
+      </details>
+      <details>
+        <summary>
+          Air fryer · Rp895.000<svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14" />
+            <path d="M12 5v14" />
+          </svg>
+        </summary>
+        <p>Daya 800 W, kapasitas 4 L, dan pengatur waktu.</p>
+      </details>
+      <details>
+        <summary>
+          Blender · Rp375.000<svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14" />
+            <path d="M12 5v14" />
+          </svg>
+        </summary>
+        <p>Daya 350 W, kapasitas 1,5 L, dan dua kecepatan.</p>
+      </details>
+      <a class="link" href="mailto:dayarumah@example.com"
+        ><svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+          <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+        ><span>Cek ketersediaan</span
+        ><svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M7 7h10v10" />
+          <path d="M7 17 17 7" /></svg
+      ></a>
+    </dialog>
+    <dialog id="custom" aria-labelledby="custom-title">
+      <form method="dialog">
+        <button aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </form>
+      <h2 id="custom-title">Pemakaian listrik</h2>
+      <form id="quote">
+        <label
+          >Produk<select id="watts">
+            <option value="600">Ketel · 600 W</option>
+            <option value="800">Air fryer · 800 W</option>
+            <option value="350">Blender · 350 W</option>
+          </select></label
+        ><label
+          >Menit pemakaian per hari<input
+            type="number"
+            id="minutes"
+            min="1"
+            max="1440"
+            required
+            value="15"
+        /></label>
+        <div class="row">Dalam 30 hari<output></output></div>
+        <p>Estimasi menggunakan daya penuh selama alat menyala. Konsumsi sebenarnya bisa berbeda.</p>
+        <button class="send">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+          </svg>
+          Salin rincian</button
+        ><small>Simulasi. Salin dan kirim rincian ke admin untuk konfirmasi.</small>
+      </form>
+    </dialog>
+    <div role="status"></div>
+  </body>
+</html>

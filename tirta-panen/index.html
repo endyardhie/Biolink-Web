@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tirta Panen — Peternakan ikan</title>
+    <meta
+      name="description"
+      content="Jadwal panen ikan air tawar, harga per kilogram, dan simulasi pembelian grosir."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <button class="share" aria-label="Bagikan halaman">
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="18" cy="5" r="3" />
+          <circle cx="6" cy="12" r="3" />
+          <circle cx="18" cy="19" r="3" />
+          <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+          <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+        </svg>
+      </button>
+      <figure>
+        <img src="hero.webp" alt="Kolam budidaya air tawar di antara perbukitan hijau" />
+        <figcaption>
+          <span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 12q2.5 2 5 0t5 0 5 0 5 0" />
+              <path d="M2 19q2.5 2 5 0t5 0 5 0 5 0" />
+              <path d="M2 5q2.5 2 5 0t5 0 5 0 5 0" /></svg
+          ></span>
+        </figcaption>
+      </figure>
+      <header>
+        <h1>Tirta Panen</h1>
+        <p>Budidaya ikan air tawar di Sleman</p>
+      </header>
+      <section>
+        <button class="link main" data-open="custom">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 3v18" />
+            <path d="m19 8 3 8a5 5 0 0 1-6 0zV7" />
+            <path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" />
+            <path d="m5 8 3 8a5 5 0 0 1-6 0zV7" />
+            <path d="M7 21h10" /></svg
+          ><span>Hitung pesanan<small>Harga grosir mulai 25 kg</small></span
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m9 18 6-6-6-6" />
+          </svg></button
+        ><button class="link" data-open="harvest">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M8 2v3" />
+            <path d="M16 2v3" />
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <path d="M3 9h18" />
+            <path d="M8 13h.01" />
+            <path d="M12 13h.01" />
+            <path d="M16 13h.01" />
+            <path d="M8 17h.01" />
+            <path d="M12 17h.01" />
+            <path d="M16 17h.01" /></svg
+          ><span>Jadwal panen</span
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m9 18 6-6-6-6" />
+          </svg></button
+        ><a
+          class="link"
+          href="https://www.google.com/maps/search/?api=1&amp;query=Minggir%2C%20Sleman"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+            />
+            <circle cx="12" cy="10" r="3" /></svg
+          ><span>Ambil di kolam<small>Minggir, Sleman</small></span
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" /></svg></a
+        ><a class="link" href="mailto:tirtapanen@example.com"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+            <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+          ><span>Kerja sama pasokan</span
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" /></svg
+        ></a>
+        <details>
+          <summary>
+            Bisa kirim ke rumah makan?<svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14" />
+              <path d="M12 5v14" />
+            </svg>
+          </summary>
+          <p>Bisa. Tanyakan ketersediaan stok dan ongkir ke admin paling lambat sehari sebelum panen.</p>
+        </details>
+      </section>
+      <footer>Tirta Panen · Halaman demo</footer>
+    </main>
+    <dialog id="harvest" aria-labelledby="harvest-title">
+      <form method="dialog">
+        <button aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </form>
+      <h2 id="harvest-title">Panen mingguan</h2>
+      <div class="row"><b>Nila</b><span>Selasa & Sabtu</span></div>
+      <div class="row"><b>Lele</b><span>Senin & Kamis</span></div>
+      <div class="row"><b>Gurami</b><span>Jumat</span></div>
+      <p>Pengambilan pukul 07.00–10.00 WIB. Hubungi kami untuk memastikan ketersediaan.</p>
+    </dialog>
+    <dialog id="custom" aria-labelledby="custom-title">
+      <form method="dialog">
+        <button aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </form>
+      <h2 id="custom-title">Hitung pesanan</h2>
+      <form id="quote">
+        <label
+          >Komoditas<select id="product">
+            <option value="34000">Nila</option>
+            <option value="24000">Lele</option>
+            <option value="54000">Gurami</option>
+          </select></label
+        ><label
+          >Berat (kg)<input
+            id="weight"
+            type="number"
+            required
+            min="1"
+            max="5000"
+            step="1"
+            value="5" /></label
+        ><small>Potongan Rp2.000/kg mulai 25 kg.</small>
+        <div class="row">Harga per kg<output id="rate"></output></div>
+        <div class="row"><b>Total</b><output id="total"></output></div>
+        <button class="send">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+          </svg>
+          Salin rincian</button
+        ><small>Simulasi. Salin dan kirim rincian ke admin untuk konfirmasi.</small>
+      </form>
+    </dialog>
+    <div role="status"></div>
+  </body>
+</html>
