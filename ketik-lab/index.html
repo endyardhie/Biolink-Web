@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#170e2b" />
+    <title>Ketik Lab — Keyboard mekanis</title>
+    <meta
+      name="description"
+      content="Keyboard mekanis dengan simulasi tombol interaktif tanpa suara, pilihan switch, dan kalkulator pesanan."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="badge">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M10 8h.01" />
+            <path d="M12 12h.01" />
+            <path d="M14 8h.01" />
+            <path d="M16 12h.01" />
+            <path d="M18 8h.01" />
+            <path d="M6 8h.01" />
+            <path d="M7 16h10" />
+            <path d="M8 12h.01" />
+            <rect width="20" height="16" x="2" y="4" rx="2" />
+          </svg>
+        </div>
+        <h1>Ketik Lab</h1>
+        <button id="share" class="round" aria-label="Bagikan halaman">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+            <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+          </svg>
+        </button>
+      </header>
+      <div id="views">
+        <section aria-label="Beranda" tabindex="-1" id="home">
+          <div class="hero">
+            <img
+              src="hero.webp"
+              alt="Susunan keyboard modular dengan keycap lavender dan merah muda"
+            />
+            <h2>Nova 65</h2>
+            <p>Hot-swap · Rp1.190.000</p>
+            <button class="primary" data-buy="0">
+              Pilih switch
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7 7h10v10" />
+                <path d="M7 17 17 7" />
+              </svg>
+            </button>
+          </div>
+          <button class="row" data-to="feature">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M10 8h.01" />
+              <path d="M12 12h.01" />
+              <path d="M14 8h.01" />
+              <path d="M16 12h.01" />
+              <path d="M18 8h.01" />
+              <path d="M6 8h.01" />
+              <path d="M7 16h10" />
+              <path d="M8 12h.01" />
+              <rect width="20" height="16" x="2" y="4" rx="2" /></svg
+            ><span>Coba tombol<small>Simulasi visual interaktif</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="row" data-buy="1">
+            <img src="detail.webp" alt="" /><span
+              >Switch Prism<small>Set 70 pcs · Rp245.000</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+          <footer>Ketik Lab · Demo</footer>
+        </section>
+        <section aria-label="Produk" tabindex="-1" id="catalog" hidden>
+          <h2>Produk</h2>
+          <p>Keyboard siap pakai atau switch untuk rakitanmu.</p>
+          <button class="option" data-buy="0">
+            <img src="hero.webp" alt="" /><span
+              >Nova 65<small>65% · Tombol panah terpisah</small><b>Rp1.190.000</b></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="option" data-buy="1">
+            <img src="detail.webp" alt="" /><span
+              >Switch Prism<small>Isi 70 switch mekanis</small><b>Rp245.000</b></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+          <footer>Ketik Lab · Demo</footer>
+        </section>
+        <section aria-label="Coba" tabindex="-1" id="feature" hidden>
+          <h2>Coba tombol</h2>
+          <p>Susun kata dengan menekan tombol virtual di bawah.</p>
+          <output id="typed" aria-live="polite"></output>
+          <div class="keys">
+            <button>K</button><button>E</button><button>T</button><button>I</button
+            ><button>L</button><button>A</button><button>B</button><button>N</button
+            ><button>O</button><button>V</button><button>Spasi</button><button>Hapus</button>
+          </div>
+          <button class="primary" data-to="catalog">
+            Lihat produk
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </button>
+          <footer>Ketik Lab · Demo</footer>
+        </section>
+        <section aria-label="Kontak" tabindex="-1" id="contact" hidden>
+          <h2>Hubungi Ketik Lab</h2>
+          <p>Senin–Sabtu pukul 10.00–19.00 WIB.</p>
+          <a class="row" href="mailto:ketik-lab@example.com"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+              <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+            ><span>Kirim email<small>ketik-lab@example.com</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+          <a
+            class="row"
+            href="https://www.google.com/maps/search/?api=1&amp;query=Lowokwaru%2C%20Malang"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+              />
+              <circle cx="12" cy="10" r="3" /></svg
+            ><span>Lihat area di peta<small>Lowokwaru, Malang</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+          <div class="title"><h3>Tanya jawab</h3></div>
+          <details>
+            <summary>
+              Bisakah switch diganti?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>Nova 65 menggunakan soket hot-swap. Pilih switch linear atau taktil saat memesan.</p>
+          </details>
+          <details>
+            <summary>
+              Bagaimana mencoba tombol?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>Ketuk tombol pada panel Coba untuk melihat respons visual tanpa suara.</p>
+          </details>
+          <div class="notice">
+            Halaman demo. Harga, lokasi, dan kontak adalah contoh. Menyalin rincian tidak mengirim
+            pesanan atau melakukan pembayaran.
+          </div>
+          <footer>Ketik Lab · Demo</footer>
+        </section>
+      </div>
+      <nav aria-label="Navigasi utama">
+        <button data-to="home" aria-current="page">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+            <path
+              d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+            /></svg
+          >Beranda</button
+        ><button data-to="catalog">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5" />
+            <path
+              d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"
+            />
+            <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05" /></svg
+          >Produk</button
+        ><button data-to="feature">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M10 8h.01" />
+            <path d="M12 12h.01" />
+            <path d="M14 8h.01" />
+            <path d="M16 12h.01" />
+            <path d="M18 8h.01" />
+            <path d="M6 8h.01" />
+            <path d="M7 16h10" />
+            <path d="M8 12h.01" />
+            <rect width="20" height="16" x="2" y="4" rx="2" /></svg
+          >Coba</button
+        ><button data-to="contact">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+            /></svg
+          >Kontak
+        </button>
+      </nav>
+      <div role="status" id="shared" hidden>Tautan disalin</div>
+    </main>
+    <dialog aria-labelledby="dialog-title">
+      <div class="split">
+        <h2 id="dialog-title">Rincian pesanan</h2>
+        <button class="close round" aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <form id="order">
+        <label
+          >Produk<select id="item">
+            <option value="1190000">Nova 65 · Rp1.190.000</option>
+            <option value="245000">Switch Prism · Rp245.000</option>
+          </select></label
+        ><label
+          >Jenis switch<select id="extra">
+            <option value="0">Linear</option>
+            <option value="35000">Taktil · Rp35.000</option>
+          </select></label
+        >
+        <div class="split">
+          <b id="unit">Unit</b>
+          <div class="step">
+            <button class="round" id="less" type="button" aria-label="Kurangi">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+              </svg></button
+            ><strong id="qty">1</strong
+            ><button class="round" id="more" type="button" aria-label="Tambah">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5v14" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="cost">Total <output id="total"></output></div>
+        <button id="copy" class="primary">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+          </svg>
+          <span aria-live="polite">Salin rincian</span></button
+        ><small>Simulasi saja. Kirim rincian ke admin untuk konfirmasi.</small>
+      </form>
+    </dialog>
+  </body>
+</html>

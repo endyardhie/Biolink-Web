@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#16181b" />
+    <title>Velora — Toko sepeda</title>
+    <meta
+      name="description"
+      content="Sepeda jalan raya dan aksesori dengan panduan ukuran rangka interaktif serta pilihan ukuran saat memesan."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="badge">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M12 17.5v-2.672a2 2 0 0 0-.586-1.414l-2.006-2.006a.5.5 0 0 1 .053-.754l3.116-2.337a.5.5 0 0 1 .716.123l1.113 1.67a2 2 0 0 0 1.664.89H17"
+            />
+            <circle cx="16" cy="5" r="1" fill="currentColor" />
+            <circle cx="18.5" cy="17.5" r="3.5" />
+            <circle cx="5.5" cy="17.5" r="3.5" />
+          </svg>
+        </div>
+        <h1>Velora</h1>
+        <button id="share" class="round" aria-label="Bagikan halaman">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+            <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+          </svg>
+        </button>
+      </header>
+      <div id="views">
+        <section aria-label="Beranda" tabindex="-1" id="home">
+          <div class="poster">
+            <img
+              src="hero.webp"
+              class="focus-photo"
+              alt="Sepeda jalan berwarna kuning dengan roda karbon"
+            />
+            <div class="caption">
+              <div>
+                <h2>Velo R1</h2>
+                <small>Karbon · Rp14.800.000</small>
+              </div>
+              <button class="primary" aria-label="Pilih Velo R1" data-buy="0">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <button class="row" data-to="feature">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"
+              />
+              <path d="m14.5 12.5 2-2" />
+              <path d="m11.5 9.5 2-2" />
+              <path d="m8.5 6.5 2-2" />
+              <path d="m17.5 15.5 2-2" /></svg
+            ><span>Cari ukuran rangka</span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="row" data-buy="1">
+            <img src="detail.webp" alt="" /><span>Helm Orbit<small>Grafit · Rp890.000</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="row" data-to="contact">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+              />
+              <circle cx="12" cy="10" r="3" /></svg
+            ><span>Kunjungi gerai</span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+          <footer>Velora · Demo</footer>
+        </section>
+        <section aria-label="Katalog" tabindex="-1" id="catalog" hidden>
+          <h2>Katalog</h2>
+          <p>Pilih sepeda atau helm untuk mengecek ukuran dan harga.</p>
+          <button class="option" data-buy="0">
+            <img src="hero.webp" alt="" /><span
+              >Velo R1<small>Rangka karbon · 2 × 11 kecepatan</small><b>Rp14.800.000</b></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="option" data-buy="1">
+            <img src="detail.webp" alt="" /><span
+              >Helm Orbit<small>Warna grafit · 240 gram</small><b>Rp890.000</b></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+          <footer>Velora · Demo</footer>
+        </section>
+        <section aria-label="Ukuran" tabindex="-1" id="feature" hidden>
+          <h2>Ukuran Velo R1</h2>
+          <p>
+            Masukkan tinggi badan untuk melihat saran awal. Pastikan kembali posisi berkendara di
+            gerai.
+          </p>
+          <label
+            >Tinggi badan<output id="reading"></output
+            ><input type="range" id="measure" min="150" max="195" value="171"
+          /></label>
+          <div id="result" class="notice" aria-live="polite"></div>
+          <button class="primary" id="fit">Pilih ukuran ini</button>
+          <footer>Velora · Demo</footer>
+        </section>
+        <section aria-label="Kontak" tabindex="-1" id="contact" hidden>
+          <h2>Hubungi Velora</h2>
+          <p>Gerai buka setiap hari pukul 08.00–18.00 WIB.</p>
+          <a class="row" href="mailto:velora@example.com"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+              <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+            ><span>Kirim email<small>velora@example.com</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+          <a
+            class="row"
+            href="https://www.google.com/maps/search/?api=1&amp;query=Dago%2C%20Bandung"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+              />
+              <circle cx="12" cy="10" r="3" /></svg
+            ><span>Lihat area di peta<small>Dago, Bandung</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+          <div class="title"><h3>Tanya jawab</h3></div>
+          <details>
+            <summary>
+              Ada layanan fitting?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>Hubungi gerai untuk membuat janji dan mencoba langsung posisi berkendara.</p>
+          </details>
+          <details>
+            <summary>
+              Apakah sepeda sudah dirakit?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>Sepeda yang diambil di gerai sudah dirakit dan disetel.</p>
+          </details>
+          <div class="notice">
+            Halaman demo. Harga, lokasi, dan kontak adalah contoh. Menyalin rincian tidak mengirim
+            pesanan atau melakukan pembayaran.
+          </div>
+          <footer>Velora · Demo</footer>
+        </section>
+      </div>
+      <nav aria-label="Navigasi utama">
+        <button data-to="home" aria-current="page">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+            <path
+              d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+            /></svg
+          >Beranda</button
+        ><button data-to="catalog">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M12 17.5v-2.672a2 2 0 0 0-.586-1.414l-2.006-2.006a.5.5 0 0 1 .053-.754l3.116-2.337a.5.5 0 0 1 .716.123l1.113 1.67a2 2 0 0 0 1.664.89H17"
+            />
+            <circle cx="16" cy="5" r="1" fill="currentColor" />
+            <circle cx="18.5" cy="17.5" r="3.5" />
+            <circle cx="5.5" cy="17.5" r="3.5" /></svg
+          >Katalog</button
+        ><button data-to="feature">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"
+            />
+            <path d="m14.5 12.5 2-2" />
+            <path d="m11.5 9.5 2-2" />
+            <path d="m8.5 6.5 2-2" />
+            <path d="m17.5 15.5 2-2" /></svg
+          >Ukuran</button
+        ><button data-to="contact">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+            /></svg
+          >Kontak
+        </button>
+      </nav>
+      <div role="status" id="shared" hidden>Tautan disalin</div>
+    </main>
+    <dialog aria-labelledby="dialog-title">
+      <div class="split">
+        <h2 id="dialog-title">Rincian pesanan</h2>
+        <button class="close round" aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <form id="order">
+        <label
+          >Produk<select id="item">
+            <option value="14800000">Velo R1 · Rp14.800.000</option>
+            <option value="890000">Helm Orbit · Rp890.000</option>
+          </select></label
+        ><label
+          >Ukuran<select id="frame">
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+          </select></label
+        >
+        <div class="split">
+          <b id="unit">Unit</b>
+          <div class="step">
+            <button class="round" id="less" type="button" aria-label="Kurangi">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+              </svg></button
+            ><strong id="qty">1</strong
+            ><button class="round" id="more" type="button" aria-label="Tambah">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5v14" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="cost">Total <output id="total"></output></div>
+        <button id="copy" class="primary">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+          </svg>
+          <span aria-live="polite">Salin rincian</span></button
+        ><small>Simulasi saja. Kirim rincian ke admin untuk konfirmasi.</small>
+      </form>
+    </dialog>
+  </body>
+</html>

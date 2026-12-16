@@ -372,6 +372,91 @@ figcaption svg {
 .link.main + button {
   background: #ecd8ff;
 }
+
+body {
+  padding: 0;
+}
+main {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  width: min(100vw, 490px);
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+header {
+  padding: calc(25px + env(safe-area-inset-top)) 10px 0;
+}
+.share {
+  top: calc(18px + env(safe-area-inset-top));
+}
+#views {
+  min-height: 0;
+  overflow: auto;
+  flex: 1;
+  scrollbar-width: thin;
+}
+section {
+  animation: reveal 0.3s ease-out;
+}
+section:focus {
+  outline: none;
+}
+section h2 {
+  padding-top: 12px;
+  letter-spacing: -0.04em;
+  font-family: Display, sans-serif;
+}
+nav {
+  display: flex;
+  flex: none;
+  justify-content: space-evenly;
+  gap: 2px;
+  margin: 6px 12px calc(12px + env(safe-area-inset-bottom));
+  padding: 6px;
+  background: white;
+  border-radius: 34px;
+  box-shadow: 0 6px 24px #64287912;
+}
+nav button {
+  flex: 1;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  min-width: 0;
+  padding: 8px 1px;
+  font-size: 11px;
+  font-weight: 800;
+  border-radius: 27px;
+  transition: background-color 0.2s;
+}
+nav button[aria-current] {
+  background: var(--accent);
+  color: white;
+}
+nav button[aria-current] svg {
+  animation: reveal 0.3s ease-out;
+}
+@media (min-width: 590px) and (min-height: 660px) {
+  main {
+    height: min(920px, 96dvh);
+  }
+}
+@media (max-width: 359px) {
+  nav {
+    margin-inline: 6px;
+  }
+  nav button {
+    font-size: 10px;
+  }
+  section {
+    padding-inline: 14px;
+  }
+  .share {
+    right: 7px;
+  }
+}
 @keyframes reveal {
   from {
     opacity: 0;

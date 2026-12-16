@@ -27,7 +27,14 @@ document.querySelector(".share").onclick = async () => {
   copyText(url);
 };
 document.querySelectorAll("[data-open]").forEach((button) => {
-  button.onclick = () => document.getElementById(button.dataset.open).showModal();
+  button.onclick = () => {
+    if (button.hasAttribute("data-product")) {
+      product.selectedIndex = Number(button.dataset.product);
+      count = 1;
+      calculate();
+    }
+    document.getElementById(button.dataset.open).showModal();
+  };
 });
 document.querySelectorAll("dialog").forEach((panel) => {
   panel.onclick = (event) => {
@@ -83,3 +90,18 @@ cart.onsubmit = (event) => {
   copyText(calculate());
 };
 calculate();
+
+const $ = (selector) => document.querySelector(selector);
+const all = (selector) => document.querySelectorAll(selector);
+const pages = all("#views>section");
+const links = all("nav button");
+function navigate(id) {
+  pages.forEach((page) => (page.hidden = page.id !== id));
+  links.forEach((button) => {
+    if (button.dataset.to === id) button.setAttribute("aria-current", "page");
+    else button.removeAttribute("aria-current");
+  });
+  $("#views").scrollTop = 0;
+  $("#" + id).focus({ preventScroll: true });
+}
+all("[data-to]").forEach((button) => (button.onclick = () => navigate(button.dataset.to)));

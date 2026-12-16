@@ -2,9 +2,11 @@
 
 Toko perlengkapan hewan dengan paket kebutuhan harian, ukuran alas tidur, dan pilihan bungkus hadiah.
 
-[Buka demo](https://endyardhie.github.io/Biolink-Web/ruma-pet/) · [Semua template](../README.md)
+[Buka demo](https://endyardhie.github.io/Biolink-Web/ruma-pet/) · [Download ZIP](https://endyardhie.github.io/Biolink-Web/downloads/ruma-pet.zip) · [Semua template](../README.md)
 
 <img src="preview.jpg" width="340" alt="Tampilan Ruma Pet di ponsel">
+
+Navigasi bawah berisi Beranda, Paket, Pengiriman, dan Kontak. Tombol pada panel Paket langsung memilih produk di dialog belanja. Jika urutan produk berubah, sesuaikan indeks `data-product` dengan pilihan `#product` mulai dari nol.
 
 ## Cara pakai
 
