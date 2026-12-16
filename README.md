@@ -1,8 +1,10 @@
 # Biolink Web
 
-**11 template biolink gratis** untuk kreator, toko, komunitas, dan usaha lokal. Setiap folder bisa langsung dibuka di browser dan diunggah ke hosting statis. Tidak perlu instalasi atau proses build.
+**16 template biolink gratis** untuk kreator, toko, komunitas, dan usaha lokal. Setiap folder bisa langsung dibuka di browser dan diunggah ke hosting statis. Tidak perlu instalasi atau proses build.
 
 [**Jelajahi galeri interaktif**](https://endyardhie.github.io/Biolink-Web/) · [Cara memakai](#cara-memakai) · [Kontribusi](CONTRIBUTING.md) · [Lisensi MIT](LICENSE)
+
+[![Galeri Biolink Web](gallery/preview.jpg)](https://endyardhie.github.io/Biolink-Web/)
 
 ## Koleksi template
 
@@ -10,6 +12,11 @@ Klik screenshot untuk mencoba demo. Tautan nama membuka kode dan panduan penyesu
 
 | Screenshot | Template dan fitur | Demo |
 | :---: | --- | :---: |
+| [<img src="teras-properti/preview.jpg" alt="Screenshot Teras Properti" width="152">](https://endyardhie.github.io/Biolink-Web/teras-properti/) | [**Teras Properti**](teras-properti/) · Agen properti<br><br>Daftar rumah, spesifikasi bangunan, dan permintaan jadwal survei di Bandung. | [Buka](https://endyardhie.github.io/Biolink-Web/teras-properti/) |
+| [<img src="garis-motor/preview.jpg" alt="Screenshot Garis Motor" width="152">](https://endyardhie.github.io/Biolink-Web/garis-motor/) | [**Garis Motor**](garis-motor/) · Showroom motor<br><br>Showroom sepeda motor dengan harga tunai, spesifikasi unit, dan pilihan jadwal uji kendara. | [Buka](https://endyardhie.github.io/Biolink-Web/garis-motor/) |
+| [<img src="kantin-saji/preview.jpg" alt="Screenshot Kantin Saji" width="152">](https://endyardhie.github.io/Biolink-Web/kantin-saji/) | [**Kantin Saji**](kantin-saji/) · Kedai & kantin<br><br>Menu makan siang dengan pilihan minuman, sambal, dan kalkulator harga per porsi. | [Buka](https://endyardhie.github.io/Biolink-Web/kantin-saji/) |
+| [<img src="lintas-kargo/preview.jpg" alt="Screenshot Lintas Kargo" width="152">](https://endyardhie.github.io/Biolink-Web/lintas-kargo/) | [**Lintas Kargo**](lintas-kargo/) · Ekspedisi laut & kontainer<br><br>Jadwal kapal dari Surabaya dan estimasi ongkir muatan gabungan atau kontainer penuh. | [Buka](https://endyardhie.github.io/Biolink-Web/lintas-kargo/) |
+| [<img src="ruang-auto/preview.jpg" alt="Screenshot Ruang Auto" width="152">](https://endyardhie.github.io/Biolink-Web/ruang-auto/) | [**Ruang Auto**](ruang-auto/) · Showroom mobil<br><br>Perbandingan mobil keluarga, pilihan warna, dan jadwal uji kendara di Surabaya. | [Buka](https://endyardhie.github.io/Biolink-Web/ruang-auto/) |
 | [<img src="nara-putri/preview.jpg" alt="Screenshot Nara Putri" width="152">](https://endyardhie.github.io/Biolink-Web/nara-putri/) | [**Nara Putri**](nara-putri/) · Desainer grafis<br><br>Portofolio desainer dengan pilihan jasa, rincian paket, dan formulir singkat untuk memulai kolaborasi. | [Buka](https://endyardhie.github.io/Biolink-Web/nara-putri/) |
 | [<img src="laut-timur/preview.jpg" alt="Screenshot Laut Timur" width="152">](https://endyardhie.github.io/Biolink-Web/laut-timur/) | [**Laut Timur**](laut-timur/) · Wisata bahari<br><br>Tur Raja Ampat dengan rencana perjalanan harian, titik pertemuan, dan estimasi biaya rombongan. | [Buka](https://endyardhie.github.io/Biolink-Web/laut-timur/) |
 | [<img src="butter-days/preview.jpg" alt="Screenshot Butter Days" width="152">](https://endyardhie.github.io/Biolink-Web/butter-days/) | [**Butter Days**](butter-days/) · Toko roti<br><br>Toko roti rumahan dengan menu harian, kalkulator prapesan, dan petunjuk pengambilan. | [Buka](https://endyardhie.github.io/Biolink-Web/butter-days/) |

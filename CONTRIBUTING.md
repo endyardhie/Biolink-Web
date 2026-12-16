@@ -15,6 +15,7 @@ Terima kasih telah membantu memperluas koleksi template biolink yang gratis digu
 
 - Utamakan HTML/CSS/JavaScript yang dapat digunakan tanpa proses build. Setiap folder harus mandiri; jangan mengandalkan aset template lain.
 - Gunakan data contoh dan tandai sebagai demo. Jangan sertakan data pribadi, kredensial, atau token.
+- Gunakan visual benda, pemandangan, atau tipografi. Hindari gambar dan ikon manusia atau hewan serta audio musik, termasuk pada screenshot.
 - Gunakan aset buatan sendiri atau aset dengan izin redistribusi yang sesuai; sertakan atribusi yang diwajibkan.
 - Jangan menambahkan pelacak, iklan, atau permintaan jaringan tersembunyi.
 - Jaga dukungan perangkat seluler, navigasi keyboard, fokus yang terlihat, dan kontras yang mudah dibaca.
