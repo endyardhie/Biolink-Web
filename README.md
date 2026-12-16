@@ -1,6 +1,6 @@
 # Biolink Web
 
-**27 template biolink gratis** untuk kreator, toko, komunitas, dan usaha lokal. Setiap folder bisa langsung dibuka di browser dan diunggah ke hosting statis. Tidak perlu instalasi atau proses build.
+**30 template biolink gratis** untuk kreator, toko, komunitas, dan usaha lokal. Setiap folder bisa langsung dibuka di browser dan diunggah ke hosting statis. Tidak perlu instalasi atau proses build.
 
 [**Jelajahi galeri interaktif**](https://endyardhie.github.io/Biolink-Web/) · [Cara memakai](#cara-memakai) · [Kontribusi](CONTRIBUTING.md) · [Lisensi MIT](LICENSE)
 
@@ -14,6 +14,9 @@ Pilih **Download ZIP** pada kartu atau **ZIP** di tabel untuk mengunduh satu tem
 
 | Screenshot | Template dan fitur | Demo | Unduh |
 | :---: | --- | :---: | :---: |
+| [<img src="kabin-embun/preview.jpg" alt="Screenshot Kabin Embun" width="152">](https://endyardhie.github.io/Biolink-Web/kabin-embun/) | [**Kabin Embun**](kabin-embun/) · Penginapan kabin<br><br>Kabin di Lembang dengan pilihan tanggal masuk, durasi menginap, dan perkiraan biaya per kabin. | [Buka](https://endyardhie.github.io/Biolink-Web/kabin-embun/) | [ZIP](https://endyardhie.github.io/Biolink-Web/downloads/kabin-embun.zip) |
+| [<img src="cetak-ria/preview.jpg" alt="Screenshot Cetak Ria" width="152">](https://endyardhie.github.io/Biolink-Web/cetak-ria/) | [**Cetak Ria**](cetak-ria/) · Percetakan digital<br><br>Percetakan digital dengan paket kartu nama, poster, dan stiker, pilihan laminasi, serta panduan menyiapkan file. | [Buka](https://endyardhie.github.io/Biolink-Web/cetak-ria/) | [ZIP](https://endyardhie.github.io/Biolink-Web/downloads/cetak-ria.zip) |
+| [<img src="bilas-kilat/preview.jpg" alt="Screenshot Bilas Kilat" width="152">](https://endyardhie.github.io/Biolink-Web/bilas-kilat/) | [**Bilas Kilat**](bilas-kilat/) · Laundry kiloan<br><br>Laundry kiloan dengan simulasi tarif reguler dan kilat, pilihan berat cucian, serta jadwal antar jemput. | [Buka](https://endyardhie.github.io/Biolink-Web/bilas-kilat/) | [ZIP](https://endyardhie.github.io/Biolink-Web/downloads/bilas-kilat.zip) |
 | [<img src="pijar-pc/preview.jpg" alt="Screenshot Pijar PC" width="152">](https://endyardhie.github.io/Biolink-Web/pijar-pc/) | [**Pijar PC**](pijar-pc/) · Toko komputer<br><br>Perakit PC dengan simulasi harga RAM dan SSD, pilihan paket, serta layanan servis. | [Buka](https://endyardhie.github.io/Biolink-Web/pijar-pc/) | [ZIP](https://endyardhie.github.io/Biolink-Web/downloads/pijar-pc.zip) |
 | [<img src="saku-mart/preview.jpg" alt="Screenshot SakuMart" width="152">](https://endyardhie.github.io/Biolink-Web/saku-mart/) | [**SakuMart**](saku-mart/) · SuperMart<br><br>Supermarket dengan keranjang belanja, promo mingguan, dan pilihan antar atau ambil di gerai. | [Buka](https://endyardhie.github.io/Biolink-Web/saku-mart/) | [ZIP](https://endyardhie.github.io/Biolink-Web/downloads/saku-mart.zip) |
 | [<img src="kilap-lab/preview.jpg" alt="Screenshot Kilap Lab" width="152">](https://endyardhie.github.io/Biolink-Web/kilap-lab/) | [**Kilap Lab**](kilap-lab/) · Car wash<br><br>Pilih paket cuci mobil, ukuran kendaraan, dan jam kunjungan untuk melihat estimasi harga. | [Buka](https://endyardhie.github.io/Biolink-Web/kilap-lab/) | [ZIP](https://endyardhie.github.io/Biolink-Web/downloads/kilap-lab.zip) |

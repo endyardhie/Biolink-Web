@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bilas Kilat — Laundry kiloan</title>
+    <meta
+      name="description"
+      content="Laundry kiloan dengan simulasi tarif reguler dan kilat, pilihan berat cucian, serta jadwal antar jemput."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <button class="share" aria-label="Bagikan halaman">
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="18" cy="5" r="3" />
+          <circle cx="6" cy="12" r="3" />
+          <circle cx="18" cy="19" r="3" />
+          <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+          <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+        </svg>
+      </button>
+      <header>
+        <h1>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M2 12q2.5 2 5 0t5 0 5 0 5 0" />
+            <path d="M2 19q2.5 2 5 0t5 0 5 0 5 0" />
+            <path d="M2 5q2.5 2 5 0t5 0 5 0 5 0" /></svg
+          >Bilas Kilat
+        </h1>
+        <p>Laundry kiloan di Surabaya</p>
+      </header>
+      <div class="wash">
+        <img
+          src="hero.webp"
+          alt="Mesin cuci putih, handuk terlipat, keranjang dan gelembung sabun"
+        />
+      </div>
+      <section aria-label="Kalkulator laundry">
+        <div class="meter">
+          <label for="kilo">Berat cucian</label><output id="weight" for="kilo"></output>
+        </div>
+        <input
+          type="range"
+          id="kilo"
+          min="2"
+          max="20"
+          value="5"
+          aria-label="Berat cucian dalam kilogram"
+        />
+        <div class="rates" role="group" aria-label="Pilih layanan">
+          <button aria-pressed="true" data-rate="8000">
+            Reguler<small>2 hari · Rp8.000/kg</small>
+          </button>
+          <button aria-pressed="false" data-rate="14000">
+            Kilat<small>6 jam · Rp14.000/kg</small>
+          </button>
+        </div>
+        <button class="estimate" data-open="order">
+          Lihat rincian <strong id="cost" aria-live="polite"></strong
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </button>
+      </section>
+      <button class="link" data-open="area">
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+          <path d="M15 18H9" />
+          <path
+            d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"
+          />
+          <circle cx="17" cy="18" r="2" />
+          <circle cx="7" cy="18" r="2" /></svg
+        ><span>Area antar jemput<small>Gratis dalam radius 3 km</small></span
+        ><svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m9 18 6-6-6-6" />
+        </svg>
+      </button>
+      <button class="link" data-open="service">
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M3 6h3" />
+          <path d="M17 6h.01" />
+          <rect width="18" height="20" x="3" y="2" rx="2" />
+          <circle cx="12" cy="13" r="5" />
+          <path d="M12 18a2.5 2.5 0 0 0 0-5 2.5 2.5 0 0 1 0-5" /></svg
+        ><span>Layanan & perawatan</span
+        ><svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m9 18 6-6-6-6" />
+        </svg>
+      </button>
+      <a class="link" href="mailto:bilas-kilat@example.com"
+        ><svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+          <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+        ><span>Hubungi gerai</span
+        ><svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M7 7h10v10" />
+          <path d="M7 17 17 7" /></svg
+      ></a>
+      <footer>Bilas Kilat · Halaman demo</footer>
+    </main>
+    <dialog id="order" aria-labelledby="order-title">
+      <form method="dialog">
+        <button aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </form>
+      <h2 id="order-title">Rincian laundry</h2>
+      <p id="summary"></p>
+      <div class="row"><b>Estimasi biaya</b><output id="total"></output></div>
+      <button class="send">
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+          <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+        </svg>
+        Salin rincian</button
+      ><small>Simulasi saja. Konfirmasi berat dan jadwal penjemputan ke gerai.</small>
+    </dialog>
+    <dialog id="area" aria-labelledby="area-title">
+      <form method="dialog">
+        <button aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </form>
+      <h2 id="area-title">Antar jemput</h2>
+      <p>
+        Gratis hingga 3 km dari gerai di Gubeng. Di luar area tersebut, antar langsung ke gerai.
+      </p>
+      <div class="row"><b>Jemput pagi</b><span>08.00–10.00 WIB</span></div>
+      <div class="row"><b>Jemput sore</b><span>15.00–17.00 WIB</span></div>
+      <a
+        class="link"
+        href="https://www.google.com/maps/search/?api=1&amp;query=Gubeng%2C%20Surabaya"
+        target="_blank"
+        rel="noopener noreferrer"
+        ><svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+          />
+          <circle cx="12" cy="10" r="3" /></svg
+        ><span>Lihat area gerai<small>Gubeng, Surabaya</small></span
+        ><svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M7 7h10v10" />
+          <path d="M7 17 17 7" /></svg
+      ></a>
+    </dialog>
+    <dialog id="service" aria-labelledby="service-title">
+      <form method="dialog">
+        <button aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </form>
+      <h2 id="service-title">Layanan laundry</h2>
+      <p>
+        Semua paket termasuk cuci, kering, setrika, dan lipat. Waktu pengerjaan dimulai setelah
+        cucian ditimbang di gerai.
+      </p>
+      <details>
+        <summary>
+          Apakah ada berat minimum?<svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14" />
+            <path d="M12 5v14" />
+          </svg>
+        </summary>
+        <p>
+          Minimal 2 kg per pesanan. Untuk cucian di atas 20 kg, hubungi gerai untuk mengatur jadwal.
+        </p>
+      </details>
+      <details>
+        <summary>
+          Bisa tanpa pewangi?<svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14" />
+            <path d="M12 5v14" />
+          </svg>
+        </summary>
+        <p>Bisa. Beri tahu gerai saat menyerahkan cucian agar kami mencatat permintaan Anda.</p>
+      </details>
+    </dialog>
+    <div role="status"></div>
+  </body>
+</html>
