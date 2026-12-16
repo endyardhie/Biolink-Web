@@ -1,0 +1,1514 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f5f7f2" />
+    <title>Singgah Kos — Kos multilokasi</title>
+    <meta
+      name="description"
+      content="24 unit kos di empat lokasi dengan daftar yang bisa dibuka dan ditutup, filter kamar kosong, serta estimasi sewa bulanan."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="badge">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M10 12h4" />
+            <path d="M10 8h4" />
+            <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+            <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" />
+            <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" />
+          </svg>
+        </div>
+        <h1>Singgah Kos</h1>
+        <button id="share" class="round" aria-label="Bagikan halaman">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+            <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+          </svg>
+        </button>
+      </header>
+      <div id="views">
+        <section aria-label="Beranda" tabindex="-1" id="home">
+          <div class="hero">
+            <img
+              src="hero.webp"
+              alt="Fasad bangunan kos tiga lantai berwarna putih dan bata"
+            /><small
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Bandung</small
+            >
+            <h2>4 lokasi, 24 unit</h2>
+            <button class="primary" data-to="catalog">
+              Lihat 16 kamar kosong
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+          <div class="title">
+            <h3>Pilihan kamar</h3>
+            <button data-to="catalog">
+              Semua unit
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+          <button class="row" data-buy="0">
+            <img src="detail.webp" alt="" /><span
+              >Dago · A101<small>Kompak · Rp1.250.000/bulan</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="row" data-buy="1">
+            <img src="detail.webp" alt="" /><span
+              >Dago · A103<small>Deluxe · Rp1.750.000/bulan</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="row" data-to="feature">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"
+              />
+              <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg
+            ><span>Fasilitas & aturan</span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+          <footer>Singgah Kos · Demo</footer>
+        </section>
+        <section aria-label="Unit" tabindex="-1" id="catalog" hidden>
+          <h2>Cari unit</h2>
+          <p>Buka lokasi, lalu pilih nomor kamar untuk melihat detailnya.</p>
+          <div class="bar">
+            <button id="free" aria-pressed="false">Hanya kosong</button
+            ><button id="expand">Buka semua lokasi</button>
+          </div>
+          <details class="site" open>
+            <summary>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M10 12h4" />
+                <path d="M10 8h4" />
+                <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+                <path
+                  d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"
+                />
+                <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg
+              ><span>Dago<small>4 kosong dari 6 unit</small></span
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div>
+              <details class="room" data-free="true">
+                <summary>
+                  A101 · Kompak<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 3 m · Kipas angin · Kamar mandi dalam</p>
+                  <b>Rp1.250.000 / bulan</b
+                  ><button class="primary" data-buy="0">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="false">
+                <summary>
+                  A102 · Studio<small>Terisi</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.500.000 / bulan</b>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  A103 · Deluxe<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>4 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.750.000 / bulan</b
+                  ><button class="primary" data-buy="1">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  A104 · Kompak<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 3 m · Kipas angin · Kamar mandi dalam</p>
+                  <b>Rp1.250.000 / bulan</b
+                  ><button class="primary" data-buy="2">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="false">
+                <summary>
+                  A105 · Studio<small>Terisi</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.500.000 / bulan</b>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  A106 · Deluxe<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>4 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.750.000 / bulan</b
+                  ><button class="primary" data-buy="3">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <a
+                class="row"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Dago%2C%20Bandung"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                  />
+                  <circle cx="12" cy="10" r="3" /></svg
+                ><span>Lihat area di peta<small>Dago, Bandung</small></span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </div>
+          </details>
+          <details class="site">
+            <summary>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M10 12h4" />
+                <path d="M10 8h4" />
+                <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+                <path
+                  d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"
+                />
+                <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg
+              ><span>Ciumbuleuit<small>4 kosong dari 6 unit</small></span
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div>
+              <details class="room" data-free="false">
+                <summary>
+                  B101 · Kompak<small>Terisi</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 3 m · Kipas angin · Kamar mandi dalam</p>
+                  <b>Rp1.350.000 / bulan</b>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  B102 · Studio<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.600.000 / bulan</b
+                  ><button class="primary" data-buy="4">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  B103 · Deluxe<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>4 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.850.000 / bulan</b
+                  ><button class="primary" data-buy="5">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="false">
+                <summary>
+                  B104 · Kompak<small>Terisi</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 3 m · Kipas angin · Kamar mandi dalam</p>
+                  <b>Rp1.350.000 / bulan</b>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  B105 · Studio<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.600.000 / bulan</b
+                  ><button class="primary" data-buy="6">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  B106 · Deluxe<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>4 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.850.000 / bulan</b
+                  ><button class="primary" data-buy="7">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <a
+                class="row"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Ciumbuleuit%2C%20Bandung"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                  />
+                  <circle cx="12" cy="10" r="3" /></svg
+                ><span>Lihat area di peta<small>Ciumbuleuit, Bandung</small></span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </div>
+          </details>
+          <details class="site">
+            <summary>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M10 12h4" />
+                <path d="M10 8h4" />
+                <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+                <path
+                  d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"
+                />
+                <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg
+              ><span>Cipaganti<small>4 kosong dari 6 unit</small></span
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div>
+              <details class="room" data-free="true">
+                <summary>
+                  C101 · Kompak<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 3 m · Kipas angin · Kamar mandi dalam</p>
+                  <b>Rp1.450.000 / bulan</b
+                  ><button class="primary" data-buy="8">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  C102 · Studio<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.700.000 / bulan</b
+                  ><button class="primary" data-buy="9">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="false">
+                <summary>
+                  C103 · Deluxe<small>Terisi</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>4 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.950.000 / bulan</b>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  C104 · Kompak<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 3 m · Kipas angin · Kamar mandi dalam</p>
+                  <b>Rp1.450.000 / bulan</b
+                  ><button class="primary" data-buy="10">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  C105 · Studio<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.700.000 / bulan</b
+                  ><button class="primary" data-buy="11">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="false">
+                <summary>
+                  C106 · Deluxe<small>Terisi</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>4 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.950.000 / bulan</b>
+                </div>
+              </details>
+              <a
+                class="row"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Cipaganti%2C%20Bandung"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                  />
+                  <circle cx="12" cy="10" r="3" /></svg
+                ><span>Lihat area di peta<small>Cipaganti, Bandung</small></span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </div>
+          </details>
+          <details class="site">
+            <summary>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M10 12h4" />
+                <path d="M10 8h4" />
+                <path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+                <path
+                  d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"
+                />
+                <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg
+              ><span>Setiabudi<small>4 kosong dari 6 unit</small></span
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <div>
+              <details class="room" data-free="true">
+                <summary>
+                  D101 · Kompak<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 3 m · Kipas angin · Kamar mandi dalam</p>
+                  <b>Rp1.550.000 / bulan</b
+                  ><button class="primary" data-buy="12">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="false">
+                <summary>
+                  D102 · Studio<small>Terisi</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.800.000 / bulan</b>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  D103 · Deluxe<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>4 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp2.050.000 / bulan</b
+                  ><button class="primary" data-buy="13">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  D104 · Kompak<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 3 m · Kipas angin · Kamar mandi dalam</p>
+                  <b>Rp1.550.000 / bulan</b
+                  ><button class="primary" data-buy="14">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <details class="room" data-free="false">
+                <summary>
+                  D105 · Studio<small>Terisi</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>3 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp1.800.000 / bulan</b>
+                </div>
+              </details>
+              <details class="room" data-free="true">
+                <summary>
+                  D106 · Deluxe<small>Kosong</small
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </summary>
+                <div>
+                  <img src="detail.webp" alt="Contoh kamar dengan meja dan ranjang" />
+                  <p>4 × 4 m · AC · Kamar mandi dalam</p>
+                  <b>Rp2.050.000 / bulan</b
+                  ><button class="primary" data-buy="15">
+                    Hitung sewa
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.9"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+              </details>
+              <a
+                class="row"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Setiabudi%2C%20Bandung"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                  />
+                  <circle cx="12" cy="10" r="3" /></svg
+                ><span>Lihat area di peta<small>Setiabudi, Bandung</small></span
+                ><svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </div>
+          </details>
+          <footer>Singgah Kos · Demo</footer>
+        </section>
+        <section aria-label="Fasilitas" tabindex="-1" id="feature" hidden>
+          <h2>Fasilitas bersama</h2>
+          <p>Semua lokasi dilengkapi dapur, dispenser air, parkir motor, dan Wi-Fi.</p>
+          <img src="detail.webp" alt="Ranjang dan meja di kamar kos" />
+          <details>
+            <summary>
+              Perabot setiap kamar<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              Kasur, lemari, meja belajar, kursi, dan kamar mandi dalam. Studio dan Deluxe
+              dilengkapi AC.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Jam tenang dan tamu<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              Tamu dapat berkunjung di ruang bersama sampai pukul 21.00. Jam tenang mulai pukul
+              22.00.
+            </p>
+          </details>
+          <button class="row" data-to="contact">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M8 2v3" />
+              <path d="M16 2v3" />
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M3 9h18" />
+              <path d="M8 13h.01" />
+              <path d="M12 13h.01" />
+              <path d="M16 13h.01" />
+              <path d="M8 17h.01" />
+              <path d="M12 17h.01" />
+              <path d="M16 17h.01" /></svg
+            ><span>Atur survei</span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+          <footer>Singgah Kos · Demo</footer>
+        </section>
+        <section aria-label="Kontak" tabindex="-1" id="contact" hidden>
+          <h2>Hubungi Singgah Kos</h2>
+          <p>Kantor Dago melayani kunjungan setiap hari pukul 09.00–18.00 WIB.</p>
+          <a class="row" href="mailto:singgah-kos@example.com"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+              <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+            ><span>Kirim email<small>singgah-kos@example.com</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+          <a
+            class="row"
+            href="https://www.google.com/maps/search/?api=1&amp;query=Dago%2C%20Bandung"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+              />
+              <circle cx="12" cy="10" r="3" /></svg
+            ><span>Lihat area di peta<small>Dago, Bandung</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+          <div class="title"><h3>Tanya jawab</h3></div>
+          <details>
+            <summary>
+              Bagaimana cara survei?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>Kirim kode unit dan dua pilihan waktu kunjungan ke pengelola.</p>
+          </details>
+          <details>
+            <summary>
+              Ada biaya tambahan?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>Listrik menggunakan token mandiri. Air dan Wi-Fi sudah termasuk dalam harga sewa.</p>
+          </details>
+          <div class="notice">
+            Halaman demo. Harga, lokasi, dan kontak adalah contoh. Menyalin rincian tidak mengirim
+            pesanan atau melakukan pembayaran.
+          </div>
+          <footer>Singgah Kos · Demo</footer>
+        </section>
+      </div>
+      <nav aria-label="Navigasi utama">
+        <button data-to="home" aria-current="page">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+            <path
+              d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+            /></svg
+          >Beranda</button
+        ><button data-to="catalog">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M10 21H2" />
+            <path d="M10 3H7a2 2 0 0 0-2 2v16" />
+            <path d="M14 12h.01" />
+            <path
+              d="M19 21V5a2 2 0 0 0-1.675-1.974l-6.163-1.013A1 1 0 0 0 10 3v18a1 1 0 0 0 1.124.992z"
+            />
+            <path d="M22 21h-3" /></svg
+          >Unit</button
+        ><button data-to="feature">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"
+            />
+            <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg
+          >Fasilitas</button
+        ><button data-to="contact">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+            /></svg
+          >Kontak
+        </button>
+      </nav>
+      <div role="status" id="shared" hidden>Tautan disalin</div>
+    </main>
+    <dialog aria-labelledby="dialog-title">
+      <div class="split">
+        <h2 id="dialog-title">Estimasi sewa</h2>
+        <button class="close round" aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <form id="order">
+        <label
+          >Unit kosong per bulan<select id="item">
+            <option value="1250000">A101 · Dago · Rp1.250.000</option>
+            <option value="1750000">A103 · Dago · Rp1.750.000</option>
+            <option value="1250000">A104 · Dago · Rp1.250.000</option>
+            <option value="1750000">A106 · Dago · Rp1.750.000</option>
+            <option value="1600000">B102 · Ciumbuleuit · Rp1.600.000</option>
+            <option value="1850000">B103 · Ciumbuleuit · Rp1.850.000</option>
+            <option value="1600000">B105 · Ciumbuleuit · Rp1.600.000</option>
+            <option value="1850000">B106 · Ciumbuleuit · Rp1.850.000</option>
+            <option value="1450000">C101 · Cipaganti · Rp1.450.000</option>
+            <option value="1700000">C102 · Cipaganti · Rp1.700.000</option>
+            <option value="1450000">C104 · Cipaganti · Rp1.450.000</option>
+            <option value="1700000">C105 · Cipaganti · Rp1.700.000</option>
+            <option value="1550000">D101 · Setiabudi · Rp1.550.000</option>
+            <option value="2050000">D103 · Setiabudi · Rp2.050.000</option>
+            <option value="1550000">D104 · Setiabudi · Rp1.550.000</option>
+            <option value="2050000">D106 · Setiabudi · Rp2.050.000</option>
+          </select></label
+        ><label>Mulai sewa<input type="date" required id="date" /></label><small id="until"></small>
+        <div class="split">
+          <b id="unit">Bulan</b>
+          <div class="step">
+            <button class="round" id="less" type="button" aria-label="Kurangi">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+              </svg></button
+            ><strong id="qty">1</strong
+            ><button class="round" id="more" type="button" aria-label="Tambah">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5v14" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="cost">Total <output id="total"></output></div>
+        <button id="copy" class="primary">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+          </svg>
+          <span aria-live="polite">Salin rincian</span></button
+        ><small>Simulasi saja. Kirim rincian ke admin untuk konfirmasi.</small>
+      </form>
+    </dialog>
+  </body>
+</html>

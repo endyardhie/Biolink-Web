@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#102655" />
+    <title>Pala Padel — Reservasi lapangan padel</title>
+    <meta
+      name="description"
+      content="Jadwal padel dua lapangan dengan tanggal, pilihan slot satu jam, dan sewa raket tambahan."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="badge">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M11 7a16 16 20 0 1 10.98 4.362" />
+            <path d="M12 12a13 13 0 0 1-8.66 5" />
+            <path d="M16.83 13.634a16 16 0 0 1-9.267 7.328" />
+            <path d="M20.66 17A13 13 0 0 0 12 12a13 13 0 0 1 0-10" />
+            <path d="M8.17 15.366a16 16 0 0 1-1.713-11.69" />
+            <circle cx="12" cy="12" r="10" />
+          </svg>
+        </div>
+        <h1>Pala Padel</h1>
+        <button id="share" class="round" aria-label="Bagikan halaman">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+            <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+          </svg>
+        </button>
+      </header>
+      <div id="views">
+        <section aria-label="Beranda" tabindex="-1" id="home">
+          <div class="hero">
+            <img src="hero.webp" alt="Raket dan bola kuning di atas lapangan padel biru" /><small
+              ><svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Kemang, Jakarta</small
+            >
+            <h2>Main padel</h2>
+            <p>Mulai Rp240.000 per jam</p>
+            <button class="primary" data-to="catalog">
+              Pilih jam main
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M8 2v3" />
+                <path d="M16 2v3" />
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <path d="M3 9h18" />
+                <path d="M8 13h.01" />
+                <path d="M12 13h.01" />
+                <path d="M16 13h.01" />
+                <path d="M8 17h.01" />
+                <path d="M12 17h.01" />
+                <path d="M16 17h.01" />
+              </svg>
+            </button>
+          </div>
+          <div class="title">
+            <h3>Lapangan indoor</h3>
+            <button data-to="feature">
+              Lihat detail
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+          <button class="row" data-to="feature">
+            <img src="detail.webp" alt="" /><span
+              >Lapangan Biru<small>Lantai 1 · Rp240.000/jam</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="row" data-to="contact">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 6v6h4" /></svg
+            ><span>Jam buka & lokasi<small>Setiap hari · 07.00–22.00</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+          <footer>Pala Padel · Demo</footer>
+        </section>
+        <section aria-label="Jadwal" tabindex="-1" id="catalog" hidden>
+          <h2>Jadwal main</h2>
+          <p>Pilih jam mulai untuk satu sesi 60 menit. Jam redup sudah terisi.</p>
+          <label>Tanggal<input type="date" id="play" required /></label>
+          <div class="bar">
+            <button aria-pressed="true">Biru</button><button aria-pressed="false">Langit</button>
+          </div>
+          <div id="slots"></div>
+          <p id="availability" role="status"></p>
+          <footer>Pala Padel · Demo</footer>
+        </section>
+        <section aria-label="Lapangan" tabindex="-1" id="feature" hidden>
+          <h2>Dua lapangan indoor</h2>
+          <p>Keduanya dilengkapi ruang ganti, loker, dan area istirahat.</p>
+          <img src="detail.webp" alt="Lapangan indoor biru dengan dinding kaca" /><button
+            class="row choose"
+          >
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M8 2v3" />
+              <path d="M16 2v3" />
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M3 9h18" />
+              <path d="M8 13h.01" />
+              <path d="M12 13h.01" />
+              <path d="M16 13h.01" />
+              <path d="M8 17h.01" />
+              <path d="M12 17h.01" />
+              <path d="M16 17h.01" /></svg
+            ><span>Lapangan Biru<small>Indoor · Lantai 1 · Rp240.000/jam</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="row choose">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M8 2v3" />
+              <path d="M16 2v3" />
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M3 9h18" />
+              <path d="M8 13h.01" />
+              <path d="M12 13h.01" />
+              <path d="M16 13h.01" />
+              <path d="M8 17h.01" />
+              <path d="M12 17h.01" />
+              <path d="M16 17h.01" /></svg
+            ><span>Lapangan Langit<small>Indoor · Lantai 2 · Rp290.000/jam</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+          <footer>Pala Padel · Demo</footer>
+        </section>
+        <section aria-label="Kontak" tabindex="-1" id="contact" hidden>
+          <h2>Hubungi Pala Padel</h2>
+          <p>Setiap hari pukul 07.00–22.00 WIB.</p>
+          <a class="row" href="mailto:pala-padel@example.com"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+              <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+            ><span>Kirim email<small>pala-padel@example.com</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+          <a
+            class="row"
+            href="https://www.google.com/maps/search/?api=1&amp;query=Kemang%2C%20Jakarta%20Selatan"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+              />
+              <circle cx="12" cy="10" r="3" /></svg
+            ><span>Lihat area di peta<small>Kemang, Jakarta Selatan</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+          <div class="title"><h3>Tanya jawab</h3></div>
+          <details>
+            <summary>
+              Kapan harus datang?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>Datang 15 menit sebelum sesi untuk mengambil perlengkapan dan bersiap.</p>
+          </details>
+          <details>
+            <summary>
+              Bagaimana memesan lapangan?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              Pilih jam pada Jadwal dan salin rincian untuk dikonfirmasi ke admin. Jadwal di sini
+              hanya simulasi.
+            </p>
+          </details>
+          <div class="notice">
+            Halaman demo. Harga, lokasi, dan kontak adalah contoh. Menyalin rincian tidak mengirim
+            pesanan atau melakukan pembayaran.
+          </div>
+          <footer>Pala Padel · Demo</footer>
+        </section>
+      </div>
+      <nav aria-label="Navigasi utama">
+        <button data-to="home" aria-current="page">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+            <path
+              d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+            /></svg
+          >Beranda</button
+        ><button data-to="catalog">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M8 2v3" />
+            <path d="M16 2v3" />
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <path d="M3 9h18" />
+            <path d="M8 13h.01" />
+            <path d="M12 13h.01" />
+            <path d="M16 13h.01" />
+            <path d="M8 17h.01" />
+            <path d="M12 17h.01" />
+            <path d="M16 17h.01" /></svg
+          >Jadwal</button
+        ><button data-to="feature">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 3v18" />
+            <path d="M3 12h18" />
+            <rect x="3" y="3" width="18" height="18" rx="2" /></svg
+          >Lapangan</button
+        ><button data-to="contact">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+            /></svg
+          >Kontak
+        </button>
+      </nav>
+      <div role="status" id="shared" hidden>Tautan disalin</div>
+    </main>
+    <dialog aria-labelledby="dialog-title">
+      <div class="split">
+        <h2 id="dialog-title">Rincian sesi</h2>
+        <button class="close round" aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <form id="order">
+        <label
+          >Lapangan<select id="item">
+            <option value="240000">Lapangan Biru · Rp240.000</option>
+            <option value="290000">Lapangan Langit · Rp290.000</option>
+          </select></label
+        >
+        <p id="slot"></p>
+        <label
+          >Sewa raket<select id="extra">
+            <option value="0">Bawa sendiri</option>
+            <option value="30000">1 raket · Rp30.000</option>
+            <option value="60000">2 raket · Rp60.000</option>
+            <option value="90000">3 raket · Rp90.000</option>
+            <option value="120000">4 raket · Rp120.000</option>
+          </select></label
+        >
+        <div class="split">
+          <b id="unit">Jam</b>
+          <div class="step">
+            <button class="round" id="less" type="button" aria-label="Kurangi">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+              </svg></button
+            ><strong id="qty">1</strong
+            ><button class="round" id="more" type="button" aria-label="Tambah">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5v14" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="cost">Total <output id="total"></output></div>
+        <button id="copy" class="primary">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+          </svg>
+          <span aria-live="polite">Salin rincian</span></button
+        ><small>Simulasi saja. Kirim rincian ke admin untuk konfirmasi.</small>
+      </form>
+    </dialog>
+  </body>
+</html>

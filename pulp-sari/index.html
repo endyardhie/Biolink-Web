@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fff9e6" />
+    <title>Pulp Sari — Jus peras dingin</title>
+    <meta
+      name="description"
+      content="Jus buah peras dingin dengan pilihan ukuran botol dan paket campur enam botol."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="badge">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M21.66 17.67a1.08 1.08 0 0 1-.04 1.6A12 12 0 0 1 4.73 2.38a1.1 1.1 0 0 1 1.61-.04z"
+            />
+            <path d="M19.65 15.66A8 8 0 0 1 8.35 4.34" />
+            <path d="m14 10-5.5 5.5" />
+            <path d="M14 17.85V10H6.15" />
+          </svg>
+        </div>
+        <h1>Pulp Sari</h1>
+        <button id="share" class="round" aria-label="Bagikan halaman">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+            <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+          </svg>
+        </button>
+      </header>
+      <div id="views">
+        <section aria-label="Beranda" tabindex="-1" id="home">
+          <div class="juice">
+            <img src="hero.webp" alt="Dua botol jus dengan potongan jeruk" />
+            <div>
+              <h2>Citrus Pagi</h2>
+              <p>Jeruk manis &amp; grapefruit</p>
+              <button class="primary" data-buy="0">
+                Rp32.000
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14" />
+                  <path d="M12 5v14" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="title">
+            <h3>Perasan hari ini</h3>
+            <button data-to="catalog">
+              Menu lengkap
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+          <button class="row" data-buy="1">
+            <img src="detail.webp" alt="" /><span
+              >Hijau Segar<small>Apel, timun, jeruk nipis</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="row" data-to="feature">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"
+              />
+              <path d="M12 22V12" />
+              <polyline points="3.29 7 12 12 20.71 7" />
+              <path d="m7.5 4.27 9 5.15" /></svg
+            ><span>Racik paket 6 botol<small>Rp175.000 · Bebas pilih rasa</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+          <footer>Pulp Sari · Demo</footer>
+        </section>
+        <section aria-label="Menu" tabindex="-1" id="catalog" hidden>
+          <h2>Menu jus</h2>
+          <p>Harga per botol 250 ml. Pilih jus untuk mengganti ukuran.</p>
+          <button class="option" data-buy="0">
+            <img src="hero.webp" alt="" /><span
+              >Citrus Pagi<small>Jeruk manis dan grapefruit</small><b>Rp32.000</b></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="option" data-buy="1">
+            <img src="detail.webp" alt="" /><span
+              >Hijau Segar<small>Apel, timun, dan jeruk nipis</small><b>Rp35.000</b></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="option" data-buy="2">
+            <img src="hero.webp" alt="" /><span
+              >Ruby<small>Grapefruit dan jambu merah</small><b>Rp37.000</b></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg></button
+          ><button class="row" data-to="feature">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"
+              />
+              <path d="M12 22V12" />
+              <polyline points="3.29 7 12 12 20.71 7" />
+              <path d="m7.5 4.27 9 5.15" /></svg
+            ><span>Racik paket</span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+          <footer>Pulp Sari · Demo</footer>
+        </section>
+        <section aria-label="Paket" tabindex="-1" id="feature" hidden>
+          <h2>Paket 6 botol</h2>
+          <p>Padukan enam botol 250 ml seharga Rp175.000 per paket.</p>
+          <div class="mix">
+            <img src="hero.webp" alt="" /><span>Citrus Pagi</span
+            ><button class="round minus" aria-label="Kurangi Citrus Pagi">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+              </svg></button
+            ><b>2</b
+            ><button class="round plus" aria-label="Tambah Citrus Pagi">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5v14" />
+              </svg>
+            </button>
+          </div>
+          <div class="mix">
+            <img src="detail.webp" alt="" /><span>Hijau Segar</span
+            ><button class="round minus" aria-label="Kurangi Hijau Segar">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+              </svg></button
+            ><b>2</b
+            ><button class="round plus" aria-label="Tambah Hijau Segar">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5v14" />
+              </svg>
+            </button>
+          </div>
+          <div class="mix">
+            <img src="hero.webp" alt="" /><span>Ruby</span
+            ><button class="round minus" aria-label="Kurangi Ruby">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+              </svg></button
+            ><b>2</b
+            ><button class="round plus" aria-label="Tambah Ruby">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5v14" />
+              </svg>
+            </button>
+          </div>
+          <p id="left" aria-live="polite"></p>
+          <button class="primary" data-buy="3">
+            Pilih paket
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </button>
+          <footer>Pulp Sari · Demo</footer>
+        </section>
+        <section aria-label="Kontak" tabindex="-1" id="contact" hidden>
+          <h2>Hubungi Pulp Sari</h2>
+          <p>Buka setiap hari pukul 07.00–17.00 WITA.</p>
+          <a class="row" href="mailto:pulp-sari@example.com"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+              <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+            ><span>Kirim email<small>pulp-sari@example.com</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+          <a
+            class="row"
+            href="https://www.google.com/maps/search/?api=1&amp;query=Renon%2C%20Denpasar"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+              />
+              <circle cx="12" cy="10" r="3" /></svg
+            ><span>Lihat area di peta<small>Renon, Denpasar</small></span
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+          <div class="title"><h3>Tanya jawab</h3></div>
+          <details>
+            <summary>
+              Kapan jus dibuat?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>Kami memeras jus setiap pagi. Pesanan paket disiapkan sesuai jadwal pengambilan.</p>
+          </details>
+          <details>
+            <summary>
+              Bisa mengembalikan botol?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>Botol kaca yang sudah dibilas bisa dikembalikan ke gerai.</p>
+          </details>
+          <div class="notice">
+            Halaman demo. Harga, lokasi, dan kontak adalah contoh. Menyalin rincian tidak mengirim
+            pesanan atau melakukan pembayaran.
+          </div>
+          <footer>Pulp Sari · Demo</footer>
+        </section>
+      </div>
+      <nav aria-label="Navigasi utama">
+        <button data-to="home" aria-current="page">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+            <path
+              d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+            /></svg
+          >Beranda</button
+        ><button data-to="catalog">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M5.116 4.104A1 1 0 0 1 6.11 3h11.78a1 1 0 0 1 .994 1.105L17.19 20.21A2 2 0 0 1 15.2 22H8.8a2 2 0 0 1-2-1.79z"
+            />
+            <path d="M6 12a5 5 0 0 1 6 0 5 5 0 0 0 6 0" /></svg
+          >Menu</button
+        ><button data-to="feature">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"
+            />
+            <path d="M12 22V12" />
+            <polyline points="3.29 7 12 12 20.71 7" />
+            <path d="m7.5 4.27 9 5.15" /></svg
+          >Paket</button
+        ><button data-to="contact">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+            /></svg
+          >Kontak
+        </button>
+      </nav>
+      <div role="status" id="shared" hidden>Tautan disalin</div>
+    </main>
+    <dialog aria-labelledby="dialog-title">
+      <div class="split">
+        <h2 id="dialog-title">Rincian pesanan</h2>
+        <button class="close round" aria-label="Tutup">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <form id="order">
+        <label
+          >Pilihan jus<select id="item">
+            <option value="32000">Citrus Pagi · Rp32.000</option>
+            <option value="35000">Hijau Segar · Rp35.000</option>
+            <option value="37000">Ruby · Rp37.000</option>
+            <option value="175000">Paket campur · Rp175.000</option>
+          </select></label
+        ><label
+          >Ukuran per botol<select id="extra">
+            <option value="0">250 ml</option>
+            <option value="22000">500 ml · Rp22.000</option>
+          </select></label
+        >
+        <p id="mixInfo"></p>
+        <div class="split">
+          <b id="unit">Botol</b>
+          <div class="step">
+            <button class="round" id="less" type="button" aria-label="Kurangi">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+              </svg></button
+            ><strong id="qty">1</strong
+            ><button class="round" id="more" type="button" aria-label="Tambah">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="M12 5v14" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="cost">Total <output id="total"></output></div>
+        <button id="copy" class="primary">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+          </svg>
+          <span aria-live="polite">Salin rincian</span></button
+        ><small>Simulasi saja. Kirim rincian ke admin untuk konfirmasi.</small>
+      </form>
+    </dialog>
+  </body>
+</html>
