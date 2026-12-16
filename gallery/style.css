@@ -77,8 +77,6 @@ header {
 .top,
 .toolbar,
 .meta,
-.heading,
-.links,
 footer {
   display: flex;
   align-items: center;
@@ -94,7 +92,6 @@ footer {
 .filters,
 .filters button,
 .search,
-.links a,
 footer a {
   display: flex;
   gap: 9px;
@@ -125,7 +122,6 @@ footer svg {
   color: white;
 }
 #theme,
-form button,
 .meta span {
   display: grid;
   place-items: center;
@@ -187,22 +183,22 @@ h1 svg {
   border-radius: 24px;
   font-size: 14px;
   font-weight: 650;
-  transition: background-color 0.18s, color 0.18s;
+  transition:
+    background-color 0.18s,
+    color 0.18s;
 }
 .filters svg {
   width: 17px;
   height: 17px;
 }
-.filters button[aria-pressed="true"],
-#open {
+.filters button[aria-pressed="true"] {
   background: var(--brand);
   color: #fff;
   border-color: var(--brand);
 }
 .filters button[aria-pressed="false"]:hover,
 #theme:hover,
-form button:hover,
-#source:hover {
+.source:hover {
   background: var(--soft);
   color: var(--accent);
 }
@@ -234,8 +230,9 @@ input::placeholder {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 28px 22px;
 }
-.card {
-  display: block;
+.template {
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
   background: var(--paper);
   border-radius: 22px;
@@ -245,6 +242,33 @@ input::placeholder {
     box-shadow 0.25s,
     transform 0.25s;
   animation: appear 0.38s ease-out both;
+}
+.card {
+  flex: 1;
+}
+.source {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 650;
+}
+.template svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.source svg {
+  width: 16px;
+}
+.template a:focus-visible {
+  outline-offset: -3px;
 }
 .preview {
   aspect-ratio: 0.78;
@@ -284,7 +308,7 @@ h2 {
   transition: 0.2s;
 }
 @media (hover: hover) {
-  .card:hover {
+  .template:hover {
     box-shadow: 0 12px 32px #28205e1a;
     transform: translateY(-4px);
   }
@@ -307,49 +331,6 @@ footer {
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-size: 14px;
-}
-dialog {
-  width: min(94%, 428px);
-  padding: 0;
-  border: none;
-  border-radius: 24px;
-  background: var(--paper);
-  color: var(--text);
-  box-shadow: 0 22px 96px #100a4566;
-}
-dialog[open] {
-  animation: appear 0.24s ease-out;
-}
-dialog::backdrop {
-  background: #111121a6;
-  backdrop-filter: blur(6px);
-}
-.heading,
-.links {
-  padding: 12px 16px;
-}
-.heading {
-  padding-left: 20px;
-}
-iframe {
-  display: block;
-  width: 100%;
-  height: min(68dvh, 740px);
-  border: none;
-  background: white;
-  color-scheme: light;
-}
-.links a {
-  justify-content: center;
-  border-radius: 23px;
-  padding: 12px 4px;
-  font-size: 14px;
-  font-weight: 700;
-  flex: 1;
-  border: 1px solid var(--line);
-}
-body:has(dialog[open]) {
-  overflow: hidden;
 }
 .sr {
   position: absolute;
@@ -461,10 +442,6 @@ body:has(dialog[open]) {
   .meta span svg {
     width: 16px;
   }
-  .links a {
-    font-size: 13px;
-    gap: 5px;
-  }
 }
 @media (max-width: 525px) {
   .intro {
@@ -481,7 +458,7 @@ body:has(dialog[open]) {
   .grid {
     gap: 16px 12px;
   }
-  .card {
+  .template {
     border-radius: 16px;
   }
   .meta {
@@ -542,9 +519,6 @@ body:has(dialog[open]) {
 @media (max-width: 360px) {
   .filters svg,
   .meta span {
-    display: none;
-  }
-  .links svg {
     display: none;
   }
 }

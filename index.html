@@ -10,8 +10,8 @@
     />
     <link rel="icon" href="gallery/logo.svg" />
     <link rel="stylesheet" href="gallery/fonts.css" />
-    <link rel="stylesheet" href="gallery/style.css" />
-    <script defer src="gallery/gallery.js"></script>
+    <link rel="stylesheet" href="gallery/style.css?v=2" />
+    <script defer src="gallery/gallery.js?v=2"></script>
   </head>
   <body>
     <header>
@@ -225,345 +225,449 @@
         /></label>
       </div>
       <div role="status" class="sr"></div>
+      <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="demo-icon" viewBox="0 0 24 24">
+          <path d="M7 7h10v10M7 17 17 7" />
+        </symbol>
+        <symbol id="source-icon" viewBox="0 0 24 24">
+          <path d="m18 16 4-4-4-4M6 8l-4 4 4 4M14.5 4l-5 16" />
+        </symbol>
+      </svg>
       <section class="grid" aria-label="Koleksi template">
-        <a class="card" data-category="Jasa" href="teras-properti/index.html"
-          ><div class="preview"><img src="teras-properti/preview.jpg" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Teras Properti</h2>
-              <p>Agen properti</p>
+        <article class="template" data-category="Jasa">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Teras Properti di tab baru"
+            href="teras-properti/index.html"
+            ><div class="preview"><img src="teras-properti/preview.jpg" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Teras Properti</h2>
+                <p>Agen properti</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/teras-properti"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Teras Properti di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Toko">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Garis Motor di tab baru"
+            href="garis-motor/index.html"
+            ><div class="preview"><img src="garis-motor/preview.jpg" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Garis Motor</h2>
+                <p>Showroom motor</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/garis-motor"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Garis Motor di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Kuliner">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Kantin Saji di tab baru"
+            href="kantin-saji/index.html"
+            ><div class="preview"><img src="kantin-saji/preview.jpg" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Kantin Saji</h2>
+                <p>Kedai & kantin</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/kantin-saji"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Kantin Saji di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Jasa">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Lintas Kargo di tab baru"
+            href="lintas-kargo/index.html"
+            ><div class="preview"><img src="lintas-kargo/preview.jpg" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Lintas Kargo</h2>
+                <p>Ekspedisi laut & kontainer</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/lintas-kargo"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Lintas Kargo di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Toko">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Ruang Auto di tab baru"
+            href="ruang-auto/index.html"
+            ><div class="preview"><img src="ruang-auto/preview.jpg" loading="lazy" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Ruang Auto</h2>
+                <p>Showroom mobil</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/ruang-auto"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Ruang Auto di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Kreator">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Nara Putri di tab baru"
+            href="nara-putri/index.html"
+            ><div class="preview"><img src="nara-putri/preview.jpg?v=2" loading="lazy" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Nara Putri</h2>
+                <p>Desainer grafis</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/nara-putri"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Nara Putri di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Jasa">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Laut Timur di tab baru"
+            href="laut-timur/index.html"
+            ><div class="preview"><img src="laut-timur/preview.jpg" loading="lazy" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Laut Timur</h2>
+                <p>Wisata bahari</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/laut-timur"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Laut Timur di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Kuliner">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Butter Days di tab baru"
+            href="butter-days/index.html"
+            ><div class="preview"><img src="butter-days/preview.jpg" loading="lazy" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Butter Days</h2>
+                <p>Toko roti</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/butter-days"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Butter Days di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Toko">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Kelopak di tab baru"
+            href="kelopak/index.html"
+            ><div class="preview"><img src="kelopak/preview.jpg" loading="lazy" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Kelopak</h2>
+                <p>Florist</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/kelopak"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Kelopak di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Komunitas">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Pagi Run di tab baru"
+            href="pagi-run/index.html"
+            ><div class="preview"><img src="pagi-run/preview.jpg?v=2" loading="lazy" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Pagi Run</h2>
+                <p>Klub lari</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/pagi-run"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Pagi Run di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Toko">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Laras di tab baru"
+            href="laras/index.html"
+            ><div class="preview"><img src="laras/preview.jpg?v=2" loading="lazy" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Laras</h2>
+                <p>Busana modest</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/laras"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Laras di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Toko">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Mimo Toys di tab baru"
+            href="mimo-toys/index.html"
+            ><div class="preview"><img src="mimo-toys/preview.jpg?v=2" loading="lazy" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Mimo Toys</h2>
+                <p>Mainan kayu</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/mimo-toys"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Mimo Toys di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Kuliner">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Mori Matcha di tab baru"
+            href="mori-matcha/index.html"
+            ><div class="preview"><img src="mori-matcha/preview.jpg" loading="lazy" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Mori Matcha</h2>
+                <p>Kedai matcha</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/mori-matcha"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Mori Matcha di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Kuliner">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Kopi Senja di tab baru"
+            href="kopi-senja/index.html"
+            ><div class="preview"><img src="kopi-senja/preview.jpg" loading="lazy" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Kopi Senja</h2>
+                <p>Kedai kopi</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/kopi-senja"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Kopi Senja di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Jasa">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Sobat Jastip di tab baru"
+            href="sobat-jastip/index.html"
+            ><div class="preview"><img src="sobat-jastip/preview.jpg?v=2" loading="lazy" alt="" /></div>
+            <div class="meta">
+              <div>
+                <h2>Sobat Jastip</h2>
+                <p>Jasa titip</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/sobat-jastip"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Sobat Jastip di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
+        <article class="template" data-category="Kuliner">
+          <a
+            class="card"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka demo Warung Padang Uni Reni di tab baru"
+            href="warung-padang-uni-reni/index.html"
+            ><div class="preview">
+              <img src="warung-padang-uni-reni/preview.jpg" loading="lazy" alt="" />
             </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Toko" href="garis-motor/index.html"
-          ><div class="preview"><img src="garis-motor/preview.jpg" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Garis Motor</h2>
-              <p>Showroom motor</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Kuliner" href="kantin-saji/index.html"
-          ><div class="preview"><img src="kantin-saji/preview.jpg" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Kantin Saji</h2>
-              <p>Kedai & kantin</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Jasa" href="lintas-kargo/index.html"
-          ><div class="preview"><img src="lintas-kargo/preview.jpg" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Lintas Kargo</h2>
-              <p>Ekspedisi laut & kontainer</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Toko" href="ruang-auto/index.html"
-          ><div class="preview"><img src="ruang-auto/preview.jpg" loading="lazy" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Ruang Auto</h2>
-              <p>Showroom mobil</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Kreator" href="nara-putri/index.html"
-          ><div class="preview"><img src="nara-putri/preview.jpg?v=2" loading="lazy" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Nara Putri</h2>
-              <p>Desainer grafis</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Jasa" href="laut-timur/index.html"
-          ><div class="preview"><img src="laut-timur/preview.jpg" loading="lazy" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Laut Timur</h2>
-              <p>Wisata bahari</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Kuliner" href="butter-days/index.html"
-          ><div class="preview"><img src="butter-days/preview.jpg" loading="lazy" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Butter Days</h2>
-              <p>Toko roti</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Toko" href="kelopak/index.html"
-          ><div class="preview"><img src="kelopak/preview.jpg" loading="lazy" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Kelopak</h2>
-              <p>Florist</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Komunitas" href="pagi-run/index.html"
-          ><div class="preview"><img src="pagi-run/preview.jpg?v=2" loading="lazy" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Pagi Run</h2>
-              <p>Klub lari</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Toko" href="laras/index.html"
-          ><div class="preview"><img src="laras/preview.jpg?v=2" loading="lazy" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Laras</h2>
-              <p>Busana modest</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Toko" href="mimo-toys/index.html"
-          ><div class="preview"><img src="mimo-toys/preview.jpg?v=2" loading="lazy" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Mimo Toys</h2>
-              <p>Mainan kayu</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Kuliner" href="mori-matcha/index.html"
-          ><div class="preview"><img src="mori-matcha/preview.jpg" loading="lazy" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Mori Matcha</h2>
-              <p>Kedai matcha</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Kuliner" href="kopi-senja/index.html"
-          ><div class="preview"><img src="kopi-senja/preview.jpg" loading="lazy" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Kopi Senja</h2>
-              <p>Kedai kopi</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Jasa" href="sobat-jastip/index.html"
-          ><div class="preview"><img src="sobat-jastip/preview.jpg?v=2" loading="lazy" alt="" /></div>
-          <div class="meta">
-            <div>
-              <h2>Sobat Jastip</h2>
-              <p>Jasa titip</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
-        <a class="card" data-category="Kuliner" href="warung-padang-uni-reni/index.html"
-          ><div class="preview">
-            <img src="warung-padang-uni-reni/preview.jpg" loading="lazy" alt="" />
-          </div>
-          <div class="meta">
-            <div>
-              <h2>Warung Padang Uni Reni</h2>
-              <p>Rumah makan</p>
-            </div>
-            <span
-              ><svg
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M7 7h10v10" />
-                <path d="M7 17 17 7" /></svg
-            ></span></div
-        ></a>
+            <div class="meta">
+              <div>
+                <h2>Warung Padang Uni Reni</h2>
+                <p>Rumah makan</p>
+              </div>
+              <span
+                ><svg aria-hidden="true"><use href="#demo-icon" /></svg></span></div
+          ></a>
+          <a
+            class="source"
+            href="https://github.com/endyardhie/Biolink-Web/tree/main/warung-padang-uni-reni"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Kode sumber Warung Padang Uni Reni di tab baru"
+          >
+            <svg aria-hidden="true"><use href="#source-icon" /></svg>
+            Kode sumber
+          </a>
+        </article>
       </section>
       <section id="empty" hidden>
         <h2>Template tidak ditemukan</h2>
@@ -587,58 +691,5 @@
           <path d="M7 17 17 7" /></svg
       ></a>
     </footer>
-    <dialog aria-labelledby="title">
-      <div class="heading">
-        <h2 id="title"></h2>
-        <form method="dialog">
-          <button aria-label="Tutup pratinjau">
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.9"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M18 6 6 18" />
-              <path d="m6 6 12 12" />
-            </svg>
-          </button>
-        </form>
-      </div>
-      <iframe title="Pratinjau template"></iframe>
-      <div class="links">
-        <a id="source" target="_blank" rel="noopener"
-          ><svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.9"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="m18 16 4-4-4-4" />
-            <path d="m6 8-4 4 4 4" />
-            <path d="m14.5 4-5 16" />
-          </svg>
-          Kode sumber</a
-        ><a id="open" target="_blank" rel="noopener"
-          >Buka demo
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.9"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M7 7h10v10" />
-            <path d="M7 17 17 7" /></svg
-        ></a>
-      </div>
-    </dialog>
   </body>
 </html>

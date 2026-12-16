@@ -17,7 +17,7 @@ theme.onclick = () => {
 };
 const search = document.querySelector("input");
 const filters = document.querySelectorAll(".filters button");
-const cards = document.querySelectorAll(".card");
+const cards = document.querySelectorAll(".template");
 const empty = document.querySelector("#empty");
 function filter() {
   const category = document.querySelector(".filters [aria-pressed=true]").dataset.category;
@@ -50,24 +50,3 @@ empty.querySelector("button").onclick = () => {
   filters[0].click();
   search.focus();
 };
-const preview = document.querySelector("dialog");
-const frame = document.querySelector("iframe");
-for (const card of cards) {
-  card.addEventListener("click", (event) => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || !preview.showModal) return;
-    event.preventDefault();
-    const slug = card.getAttribute("href").split("/")[0];
-    const name = card.querySelector("h2").textContent;
-    document.querySelector("#title").textContent = name;
-    document.querySelector("#source").href =
-      "https://github.com/endyardhie/Biolink-Web/tree/main/" + slug;
-    document.querySelector("#open").href = card.href;
-    frame.title = "Pratinjau " + name;
-    frame.src = card.href;
-    preview.showModal();
-  });
-}
-preview.addEventListener("close", () => frame.removeAttribute("src"));
-preview.addEventListener("click", (event) => {
-  if (event.target === preview) preview.close();
-});

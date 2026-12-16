@@ -8,7 +8,9 @@
 
 ## Koleksi template
 
-Klik screenshot untuk mencoba demo. Tautan nama membuka kode dan panduan penyesuaian masing-masing template.
+Di [galeri](https://endyardhie.github.io/Biolink-Web/), klik kartu untuk membuka demo di tab baru. Filter dan pencarian tetap aktif di tab galeri.
+
+Klik screenshot pada tabel untuk mencoba demo. Tautan nama membuka kode dan panduan penyesuaian masing-masing template.
 
 | Screenshot | Template dan fitur | Demo |
 | :---: | --- | :---: |
